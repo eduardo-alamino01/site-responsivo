@@ -1,0 +1,404 @@
+/* ESTILOS GLOBAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #007bff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.nav-link {
+    margin: 0 8px;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+/* BANNER PRINCIPAL */
+.banner {
+    background-color: #007bff;
+    color: white;
+    padding: 120px 20px 80px;
+    text-align: center;
+    margin-top: 56px;
+}
+
+.banner h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.95;
+}
+
+.banner .btn {
+    padding: 12px 40px;
+    font-size: 1rem;
+}
+
+.data-hora {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* SEÇÃO DESTAQUES */
+.destaques {
+    background-color: #f8f9fa;
+}
+
+.destaque-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.destaque-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.destaque-card i {
+    font-size: 2.5rem;
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.destaque-card h5 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.destaque-card p {
+    font-size: 0.95rem;
+    color: #666;
+    margin: 0;
+}
+
+/* BARRA DE PESQUISA */
+.input-group {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+}
+
+.input-group .form-control {
+    border: none;
+    padding: 10px 15px;
+}
+
+.input-group .input-group-text {
+    background: #007bff;
+    color: white;
+    border: none;
+}
+
+/* SEÇÃO CURSOS */
+.cursos {
+    background-color: white;
+}
+
+.curso-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.curso-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.curso-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.btn-saiba-mais {
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    padding: 8px 20px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-saiba-mais:hover {
+    background-color: #0056b3;
+}
+
+/* CARROSSEL */
+.carousel-item {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.carousel-item img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #007bff;
+}
+
+.carousel-item h5 {
+    font-size: 1.2rem;
+    margin-top: 15px;
+}
+
+.carousel-item p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* FORMULÁRIO */
+.contato {
+    background-color: #f8f9fa;
+}
+
+.form-control {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    transition: border-color 0.2s;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+#contactForm .btn {
+    padding: 10px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+/* FOOTER */
+footer {
+    background-color: #007bff;
+    color: white;
+    font-weight: 600;
+}
+
+/* BOTÃO VOLTAR AO TOPO */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s;
+}
+
+.back-to-top:hover {
+    background-color: #0056b3;
+}
+
+/* RESPONSIVIDADE - MEDIA QUERIES */
+
+/* TABLET (até 768px) */
+@media (max-width: 768px) {
+    .banner {
+        padding: 100px 15px 60px;
+    }
+    
+    .banner h1 {
+        font-size: 2rem;
+    }
+    
+    .banner p {
+        font-size: 1rem;
+    }
+    
+    .data-hora {
+        font-size: 0.8rem;
+    }
+    
+    .cursos,
+    .destaques,
+    .contato,
+    .professores {
+        padding: 40px 15px !important;
+    }
+    
+    .destaque-card {
+        padding: 20px;
+        margin-bottom: 15px;
+    }
+    
+    .destaque-card i {
+        font-size: 2rem;
+    }
+}
+
+/* CELULAR (até 576px) */
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 1rem;
+    }
+    
+    .nav-link {
+        font-size: 0.95rem;
+        margin: 5px 0;
+    }
+    
+    .banner {
+        padding: 80px 10px 50px;
+        margin-top: 56px;
+    }
+    
+    .banner h1 {
+        font-size: 1.8rem;
+        margin-bottom: 12px;
+    }
+    
+    .banner p {
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+    }
+    
+    .banner .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+        width: 100%;
+    }
+    
+    .data-hora {
+        margin-top: 20px;
+        font-size: 0.75rem;
+    }
+    
+    .cursos,
+    .destaques,
+    .contato,
+    .professores {
+        padding: 30px 10px !important;
+    }
+    
+    .cursos h2,
+    .destaques h2,
+    .contato h2,
+    .professores h2 {
+        font-size: 1.6rem;
+        margin-bottom: 25px;
+    }
+    
+    .destaque-card {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+    
+    .destaque-card i {
+        font-size: 1.8rem;
+    }
+    
+    .destaque-card h5 {
+        font-size: 1rem;
+    }
+    
+    .curso-card img {
+        height: 150px;
+    }
+    
+    .card-title {
+        font-size: 1.1rem;
+    }
+    
+    .card-text {
+        font-size: 0.9rem;
+    }
+    
+    .carousel-item {
+        padding: 25px 10px;
+    }
+    
+    .carousel-item img {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .carousel-item h5 {
+        font-size: 1rem;
+    }
+    
+    .carousel-item p {
+        font-size: 0.85rem;
+    }
+    
+    .form-control {
+        font-size: 0.95rem;
+    }
+    
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+        bottom: 15px;
+        right: 15px;
+        font-size: 0.9rem;
+    }
+}
